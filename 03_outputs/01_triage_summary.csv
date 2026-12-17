@@ -1,0 +1,4 @@
+scenario,db_bytes,wal_bytes,sql_visible_rows,uri_ro_deleted_found,recovered_db,recovered_wal,total_recovered,recovery_rate_pct,false_positives,hash_1_raw_rb,hash_2_uri_mode_ro,hash_3_standard_rw
+01_mode_delete,20480,0,5,0,14,0,14,70.0,0,INTACT (100% Match),INTACT (100% Match),INTACT (100% Match)
+02_wal_pre_checkpoint,4096,144232,5,0,0,20,20,100.0,0,INTACT (100% Match),TAMPERED (chat_sim.db-shm MODIFIED),"TAMPERED (chat_sim.db MODIFIED, chat_sim.db-wal MISSING, chat_sim.db-shm MISSING)"
+03_wal_post_truncate,20480,0,5,0,14,0,14,70.0,0,INTACT (100% Match),TAMPERED (chat_sim.db-shm MODIFIED),"TAMPERED (chat_sim.db-wal MISSING, chat_sim.db-shm MISSING)"

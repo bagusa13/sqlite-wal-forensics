@@ -1,0 +1,20 @@
+=== CHAIN OF CUSTODY & INTEGRITY VERIFICATION LOG ===
+Timestamp (UTC) : 2026-12-17T04:34:12.600827+00:00
+Database File   : chat_sim.db (SQLite 3.50.4)
+Dataset         : 5 active control, 20 deleted target
+
+[01_mode_delete] DB=20480 B | WAL=0 B
+  T0 SHA-256 (chat_sim.db): 988ded059e02f2a9efa3565b0385db52e6c9d3155597a3ef7f1621be4b86ce3a
+  Recovery=14/20 (70.0%) | FP=0 | RawRB=INTACT (100% Match) | UriRO=INTACT (100% Match) | StdRW=INTACT (100% Match)
+
+[02_wal_pre_checkpoint] DB=4096 B | WAL=144232 B
+  T0 SHA-256 (chat_sim.db): 5c9dec1886cc01f5f2307ee1ea87f9b32a4cef0f8f9a2c68beebc558013bedab
+  T0 SHA-256 (chat_sim.db-wal): c6297b969e36a56c3cb0a9bcbeaca1e8871c755f18696fa908a79ce52d72967a
+  T0 SHA-256 (chat_sim.db-shm): c7c25ba076854e64ecb23c729c006949afacde9047c25a60de6d88d2b31a099e
+  Recovery=20/20 (100.0%) | FP=0 | RawRB=INTACT (100% Match) | UriRO=TAMPERED (chat_sim.db-shm MODIFIED) | StdRW=TAMPERED (chat_sim.db MODIFIED, chat_sim.db-wal MISSING, chat_sim.db-shm MISSING)
+
+[03_wal_post_truncate] DB=20480 B | WAL=0 B
+  T0 SHA-256 (chat_sim.db): 973cfe78be31f45acd8526c39c9c7e9602204e09fbbbac53686eb1d8eb3a661d
+  T0 SHA-256 (chat_sim.db-wal): e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  T0 SHA-256 (chat_sim.db-shm): 7175805411cb937e97b7766029dc1d781ff9ba5099b9ed3e5305015ef6159aeb
+  Recovery=14/20 (70.0%) | FP=0 | RawRB=INTACT (100% Match) | UriRO=TAMPERED (chat_sim.db-shm MODIFIED) | StdRW=TAMPERED (chat_sim.db-wal MISSING, chat_sim.db-shm MISSING)

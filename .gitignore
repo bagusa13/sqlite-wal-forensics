@@ -1,0 +1,8 @@
+__pycache__/
+_live_tmp/
+02_working_copies/
+*.pyc
+.vscode/
+.DS_Store
+Thumbs.db
+*.swp

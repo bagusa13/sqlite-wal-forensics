@@ -1,0 +1,16 @@
+{
+  "db_name": "chat_sim.db",
+  "sqlite_version": "3.50.4",
+  "personas": [
+    "alex_sim",
+    "emma_sim",
+    "marcus_sim"
+  ],
+  "normal_msg_count": 5,
+  "secret_msg_count": 20,
+  "scenarios": [
+    "01_mode_delete",
+    "02_wal_pre_checkpoint",
+    "03_wal_post_truncate"
+  ]
+}
